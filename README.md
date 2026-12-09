@@ -4,7 +4,7 @@
 
 ## 🎯 Overview
 
-S.P.I.N.E. is a complete IoT ecosystem for precision agriculture combining:
+S.P.I.R.E is a complete IoT ecosystem for precision agriculture combining:
 
 - **Smart Hardware**: ESP32-based mobile robot with 9 soil sensors + GPS
 - **Real-time Backend**: Node.js/Express with MongoDB and WebSocket support
